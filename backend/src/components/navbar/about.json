@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_navbar_abouts",
+  "info": {
+    "displayName": "headData"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
